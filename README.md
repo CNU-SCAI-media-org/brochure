@@ -59,3 +59,5 @@ python build.py
 파일명이 같으면 브라우저·CDN 캐시 때문에 남들에게는 옛날 이미지가 보일 수 있습니다.
 `build.py` 가 출력이 바뀔 때 캐시 버전(`?v=N`)을 자동으로 올려 주므로,
 빌드 후 바뀐 파일을 전부 함께 커밋하기만 하면 됩니다.
+
+Maintained by the PR & Media team, School of Computer Science and AI, Chungnam National University.
